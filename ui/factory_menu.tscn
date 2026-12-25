@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bi1be3m2tn6ol"]
+
+[node name="Window" type="Window" unique_id=45900009]
+oversampling_override = 1.0
+mode = 2
+position = Vector2i(10, 50)
+size = Vector2i(200, 200)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1214095222]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 19
+size_flags_vertical = 4
+text = "Testing"

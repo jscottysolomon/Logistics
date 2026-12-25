@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://ca58iedmytsjc"]
+
+[ext_resource type="PackedScene" uid="uid://b05kende77fi6" path="res://scenes/factory.tscn" id="1_bdh1m"]
+
+[node name="Manager" type="Node2D" unique_id=1892570974]
+
+[node name="Factory" parent="." unique_id=722680103 instance=ExtResource("1_bdh1m")]
+
+[node name="Factory2" parent="." unique_id=564567294 instance=ExtResource("1_bdh1m")]
